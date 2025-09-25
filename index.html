@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+ <meta charset="UTF-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>UK E-Sports League</title>
+ <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+ <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+ <link href="style.css" rel="stylesheet">
+ <style>
+      /* Styles for the background video */
+      .video-background {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        z-index: -1; /* Ensure video is behind other content */
+      }
+
+      .video-background iframe {
+        width: 100vw;
+        height: 100vh;
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        pointer-events: none; /* Allows interaction with elements above the video */
+      }
+
+      /* Dark overlay to ensure text readability */
+      .hero::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.6); /* Adjust opacity as needed */
+        z-index: -1;
+      }
+ </style>
+ </head>
+ <body>
+ <div id="nav-placeholder"></div>
+
+ <script src="nav.js"></script>
+
+ <div class="video-background">
+        <iframe
+            src="https://www.youtube.com/embed/E3pJV16STvo?controls=0&showinfo=0&rel=0&autoplay=1&loop=1&mute=1&playlist=E3pJV16STvo"
+            frameborder="0"
+            allow="autoplay; encrypted-media"
+            allowfullscreen
+        ></iframe>
+    </div>
+
+ <section class="hero">
+ <div class="hero-content">
+ <h1 class="hero-title">UK E-SPORTS LEAGUE</h1>
+ <p class="hero-subtitle">PUBG MOBILE CHAMPIONSHIP 2025</p>
+ <p class="hero-description">
+ <i class="fas fa-trophy"></i> Join the Ultimate Gaming Championship! <i class="fas fa-trophy"></i><br>
+                 Compete across UK cities with elite teams in professional esports tournaments.
+                 Experience world-class gaming competition with cutting-edge technology,
+                 professional teams, and over £300,000 in prize pools.
+ </p>
+ <div class="hero-cta">
+ <a href="register_form.html" class="btn btn-primary">
+ <i class="fas fa-gamepad"></i> JOIN TOURNAMENT
+                 </a>
+ <a href="admin_login.html" class="btn btn-secondary">
+ <i class="fas fa-cog"></i> ADMIN PANEL
+                 </a>
+ </div>
+ </div>
+ </section>
+
+ <section class="live-stream">
+ <div class="container">
+ <div class="text-center">
+ <h2 class="section-title">GAMING VENUES</h2>
+ <p class="section-subtitle">
+                     Professional gaming venues where champions are made
+                 </p>
+ </div>
+
+ <div class="carousel-container">
+ <div class="carousel-track">
+ <div class="carousel-slide">
+ <img src="https://images.pexels.com/photos/442576/pexels-photo-442576.jpeg"
+ alt="Sunderland Gaming Center" class="carousel-image">
+ <div class="carousel-content">
+ <h3 class="carousel-title">Sunderland Gaming Center</h3>
+ <p class="carousel-description">
+                                 Professional gaming center with 4K displays, premium lighting, and high-end gaming setups
+                             </p>
+ </div>
+ </div>
+ <div class="carousel-slide">
+ <img src="https://images.pexels.com/photos/3165335/pexels-photo-3165335.jpeg"
+ alt="Newcastle Gaming Hub" class="carousel-image">
+ <div class="carousel-content">
+ <h3 class="carousel-title">Newcastle Gaming Hub</h3>
+ <p class="carousel-description">
+                                 High-performance gaming stations with professional lighting and sound-proof gaming pods
+                             </p>
+ </div>
+ </div>
+ <div class="carousel-slide">
+ <img src="https://images.pexels.com/photos/1293269/pexels-photo-1293269.jpeg"
+ alt="Middlesbrough Gaming Complex" class="carousel-image">
+ <div class="carousel-content">
+ <h3 class="carousel-title">Middlesbrough Gaming Complex</h3>
+ <p class="carousel-description">
+                                 Advanced gaming setup with ultra-responsive displays and professional communication systems
+                             </p>
+ </div>
+ </div>
+ <div class="carousel-slide">
+ <img src="https://images.pexels.com/photos/3829227/pexels-photo-3829227.jpeg"
+ alt="Durham Championship Arena" class="carousel-image">
+ <div class="carousel-content">
+ <h3 class="carousel-title">Durham Championship Arena</h3>
+ <p class="carousel-description">
+                                 Championship arena with stadium seating, massive screens, and premium spectator experience
+                             </p>
+ </div>
+ </div>
+ </div>
+ <button class="carousel-controls carousel-prev">❮</button>
+ <button class="carousel-controls carousel-next">❯</button>
+ <div class="carousel-indicators">
+ <span class="carousel-indicator active" data-index="0"></span>
+ <span class="carousel-indicator" data-index="1"></span>
+ <span class="carousel-indicator" data-index="2"></span>
+ <span class="carousel-indicator" data-index="3"></span>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <section class="section section-dark">
+ <div class="container">
+ <h2 class="section-title">TOURNAMENT FEATURES</h2>
+ <p class="section-subtitle">
+                 Advanced gaming infrastructure with real-time statistics and professional tournament management
+             </p>
+
+ <div class="feature-grid">
+ <div class="feature-card">
+ <div class="feature-icon"><i class="fas fa-desktop"></i></div>
+ <h3 class="feature-title">Professional Gaming Setups</h3>
+ <p class="feature-description">
+                         Professional gaming setups with high-end hardware, cooling systems,
+                         and real-time performance tracking with advanced analytics dashboard
+                         for ultimate competitive gaming experience.
+                     </p>
+ </div>
+
+ <div class="feature-card">
+ <div class="feature-icon"><i class="fas fa-users"></i></div>
+ <h3 class="feature-title">Team-Based Competition</h3>
+ <p class="feature-description">
+                         Each player competes as part of an elite team in intense gaming
+                         tournaments, fostering teamwork, strategic coordination, and city
+                         pride in the ultimate esports championship.
+                     </p>
+ </div>
+
+ <div class="feature-card">
+ <div class="feature-icon"><i class="fas fa-crown"></i></div>
+ <h3 class="feature-title">Path to Championship</h3>
+ <p class="feature-description">
+                         Winning teams from each city tournament advance to compete in the
+                         national finals for the ultimate esports championship title
+                         and substantial prize pools.
+                     </p>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <section class="section">
+ <div class="container">
+ <h2 class="section-title">PRIZE CATEGORIES</h2>
+ <p class="section-subtitle">
+                 Multiple prize categories with rewards across age groups, gender divisions,
+                 and team performance achievements
+             </p>
+
+ <div class="prize-grid">
+ <div class="prize-card">
+ <div class="prize-icon"><i class="fas fa-users"></i></div>
+ <h3 class="prize-title">Age Divisions</h3>
+ <p class="prize-description">
+                         Fair competition across age divisions with dedicated prizes
+                         for junior players (Under 18), young adults (18-25), experienced
+                         players (26-35), and veteran gamers (36+).
+                     </p>
+ </div>
+
+ <div class="prize-card">
+ <div class="prize-icon"><i class="fas fa-balance-scale"></i></div>
+ <h3 class="prize-title">Gender Divisions</h3>
+ <p class="prize-description">
+                         Recognition and substantial prizes across all gender divisions,
+                         promoting inclusivity and diversity in competitive esports gaming.
+                     </p>
+ </div>
+
+ <div class="prize-card">
+ <div class="prize-icon"><i class="fas fa-trophy"></i></div>
+ <h3 class="prize-title">Team Performance</h3>
+ <p class="prize-description">
+                         Awards for exceptional team coordination, strategic gameplay,
+                         and overall tournament performance in esports competition across
+                         all UK gaming venues.
+                     </p>
+ </div>
+ </div>
+
+ <div class="text-center mt-4">
+ <a href="prizes.html" class="btn btn-primary">
+ <i class="fas fa-gift"></i> VIEW ALL PRIZES
+                 </a>
+ </div>
+ </div>
+ </section>
+
+ <section class="section section-dark">
+ <div class="container">
+ <h2 class="section-title">GAMING TECHNOLOGY</h2>
+ <p class="section-subtitle">
+                 Experience the future of esports competition with cutting-edge
+                 gaming technology and tournament infrastructure
+             </p>
+
+ <div class="feature-grid">
+ <div class="feature-card">
+ <div class="feature-icon"><i class="fas fa-chart-bar"></i></div>
+ <h3 class="feature-title">Live Tournament Analytics</h3>
+ <p class="feature-description">
+                         Advanced tracking systems monitor player performance, scores, reaction times,
+                         and strategic decisions with instant leaderboard updates
+                         and detailed tournament statistics.
+                     </p>
+ </div>
+ <div class="feature-card">
+ <div class="feature-icon"><i class="fas fa-gamepad"></i></div>
+ <h3 class="feature-title">Performance Metrics</h3>
+ <p class="feature-description">
+                         Comprehensive gaming performance analysis including reaction times,
+                         decision-making speed, team coordination scores, and individual
+                         skill ratings across all tournament events.
+                     </p>
+ </div>
+ <div class="feature-card">
+ <div class="feature-icon"><i class="fas fa-desktop"></i></div>
+ <h3 class="feature-title">Professional Gaming Rigs</h3>
+ <p class="feature-description">
+                         High-end gaming systems with 144Hz displays, advanced cooling,
+                         professional peripherals, and premium headsets for the ultimate
+                         competitive gaming experience.
+                     </p>
+ </div>
+ <div class="feature-card">
+ <div class="feature-icon"><i class="fas fa-headphones"></i></div>
+ <h3 class="feature-title">Professional Audio</h3>
+ <p class="feature-description">
+                         Crystal-clear gaming headsets provide immersive audio experience,
+                         letting players hear every detail with precision sound positioning
+                         for competitive advantage in tournaments.
+                     </p>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <section class="section">
+ <div class="container">
+ <div class="text-center">
+ <h2 class="section-title">JOIN THE COMPETITION</h2>
+ <p class="section-subtitle">
+                     Join the UK E-Sports League and compete with the nation's elite
+                     gaming professionals. Register for exclusive merchandise and tournament updates.
+                 </p>
+
+ <div class="hero-cta">
+ <a href="register_form.html" class="btn btn-primary">
+ <i class="fas fa-user-plus"></i> JOIN TOURNAMENT
+                 </a>
+ <a href="tournaments.html" class="btn btn-secondary">
+ <i class="fas fa-calendar"></i> TOURNAMENT SCHEDULE
+                 </a>
+ </div>
+ </div>
+ </div>
+ </section>
+
+ <script>
+         document.addEventListener('DOMContentLoaded', function () {
+             // Simple carousel functionality
+             const track = document.querySelector('.carousel-track');
+             const slides = Array.from(track.children);
+             const nextButton = document.querySelector('.carousel-next');
+             const prevButton = document.querySelector('.carousel-prev');
+             const indicators = document.querySelectorAll('.carousel-indicator');
+
+             // Set initial position
+             let currentIndex = 0;
+             updateSlidePosition();
+
+             function updateSlidePosition() {
+                 const slideWidth = slides[0].getBoundingClientRect().width;
+                 const newTransformValue = -currentIndex * slideWidth;
+                 track.style.transform = `translateX(${newTransformValue}px)`;
+
+                 // Update indicators
+                 indicators.forEach((indicator, index) => {
+                     if (index === currentIndex) {
+                         indicator.classList.add('active');
+                     } else {
+                         indicator.classList.remove('active');
+                     }
+                 });
+             }
+
+             // Next button event listener
+             nextButton.addEventListener('click', function () {
+                 currentIndex = (currentIndex + 1) % slides.length;
+                 updateSlidePosition();
+             });
+
+             // Previous button event listener
+             prevButton.addEventListener('click', function () {
+                 currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+                 updateSlidePosition();
+             });
+
+             // Indicator event listeners
+             indicators.forEach(indicator => {
+                 indicator.addEventListener('click', function () {
+                     currentIndex = parseInt(this.getAttribute('data-index'));
+                     updateSlidePosition();
+                 });
+             });
+
+             // Optional: Auto advance can be enabled by uncommenting below
+             // setInterval(() => {
+             //     currentIndex = (currentIndex + 1) % slides.length;
+             //     updateSlidePosition();
+             // }, 5000);
+
+             // Handle window resize
+             window.addEventListener('resize', function () {
+                 updateSlidePosition();
+             });
+
+         });
+ </script>
+ </body>
+</html>
